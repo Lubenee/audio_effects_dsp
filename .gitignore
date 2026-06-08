@@ -1,0 +1,11 @@
+# Compiled outputs / IDE caches
+build/
+.cache/
+.DS_Store
+
+# Executables
+AudioEffectsApp
+nebul_dsp
+
+# Large wav or temporary test audio files
+*.wav
