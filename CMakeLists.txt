@@ -7,7 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # Include directories
-include_directories(include include/effects include/FileHandlers include/FileHandlers/wave include/utils)
+include_directories(include include/effects include/FileHandlers include/FileHandlers/wave include/utils include/TimeSeriesDenoising)
 
 # Executable output
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}")
